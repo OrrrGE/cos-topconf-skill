@@ -167,3 +167,7 @@ Agent 将按以下步骤与你协作：
 ## License
 
 [MIT License](./LICENSE)
+
+## 致谢
+
+感谢 [LINUX DO 社区](https://linux.do)（https://linux.do）提供的开放交流氛围、灵感启发与支持。

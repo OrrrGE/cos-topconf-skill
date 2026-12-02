@@ -165,3 +165,7 @@ The agent will guide you through:
 ## License
 
 [MIT License](./LICENSE)
+
+## Acknowledgements
+
+Special thanks to the [LINUX DO](https://linux.do) community (https://linux.do) for its open sharing spirit, inspiration, and support.
