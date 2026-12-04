@@ -107,10 +107,10 @@ python <OUT>/<slug>/scripts/cards.py check-skill
 
 按 `references/phase3_assembly_qa.md` 派发一个**全新无前置上下文的 subagent**，仅凭 `<OUT>/<slug>/` 连续完成三项实战验收并写入 `<OUT>/验收/`：
 1. 模式 (B)：输出 3 个具体 idea，完成双轮查新与可行性评估（`1_ideas.md`）；
-2. 模式 (C)：选最优 idea 设计完整实验方案（`2_experiment_plan.md`）；
+2. 模式 (C)：选最优 idea 设计完整实验方案，每条建议附论文名、原文小节/表号及原作者基线选型理由（`2_experiment_plan.md`）；
 3. 模式 (D)+(E)：撰写英文引言（自家数字全用 `[TODO]` 占位，零编造）并用模式 (E) 冷酷自审（`3_intro_and_review.md`）。
 
-根据验收报告核查 7 类高频缺陷，直接修补 `<OUT>/<slug>/` 后重跑 `check-refs` 与 `check-skill`。
+根据验收报告核查 8 类高频缺陷，直接修补 `<OUT>/<slug>/` 后重跑 `check-refs` 与 `check-skill`。
 
 ### Phase 6：交付、样本盲区清单与多 Agent 安装
 

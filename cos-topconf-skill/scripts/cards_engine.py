@@ -196,6 +196,13 @@ def check_structure(meta: dict, body: str, stem: str, schema: dict) -> tuple[lis
             errors.append(f"缺少章节「## {num}. {title}」")
         elif len(sections[num]) < 15:
             warnings.append(f"章节 {num} 内容过短")
+
+    # 软提示：实验型论文的第 4 节应保留原文小节/表号，便于后续实验建议精准回溯
+    sec4 = sections.get(4, "")
+    is_non_exp = str(meta.get("paper_type", "")).lower() in ("note", "doc", "slides", "web_doc", "survey")
+    if sec4 and not is_non_exp and "不适用" not in sec4:
+        if not re.search(r"(?:§\s*\d|Section\s+\d|Sec\.\s*\d|Table\s+\d|Fig(?:ure)?\.?\s*\d|Appendix\s+[A-Z0-9]|第\s*\d+\s*节|表\s*\d)", sec4, re.I):
+            warnings.append("第 4 节未检测到原文小节号或表/图号（如 §4.1 / Table 1），建议补充以便实验建议回溯原文")
     return errors, warnings
 
 

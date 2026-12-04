@@ -61,7 +61,7 @@ Includes cross-discipline adaptation guides (AI/ML, Systems/Security, Theory, HC
 |---|---|---|
 | **(A) Domain Q&A** | Paradigm map, technical lineage, crowding assessment, white-space list | `paradigms.md`, `corpus_stats.md`, `frontier.md` |
 | **(B) Idea Brainstorming & Novelty Check** | Gap mining → Subarea × Pattern matrix → **two-pass novelty check (mechanism + selling point)** → compute-tiered feasibility & MVE | `idea_playbook.md`, `paradigms.md`, `frontier.md` |
-| **(C) Experimental Design & Result Analysis** | Datasets/splits, categorized baselines with cited table numbers (scale & leakage checks), ablations, efficiency & must-answer reviewer checklist | `datasets_metrics.md`, `reviewer_lens.md`, Cards §4/§8 |
+| **(C) Experimental Design & Result Analysis** | Datasets/splits, categorized baselines with cited table numbers (scale & leakage checks), ablations, efficiency & reviewer checklist; **every suggestion carries paper title, section/table locator, and original baseline selection rationale** | `datasets_metrics.md`, `reviewer_lens.md`, Cards §4/§8 |
 | **(D) Section Writing & Polishing** | Venue- and paper-type-aware drafting with move annotations and verbatim phrase bank; unrun numbers marked `[TODO]` (zero fabrication) | `writing_style.md`, `anti_defensive.md`, Cards §5/§6 |
 | **(E) Mock Peer Review** | Section- and table-specific critique ranked Fatal → Major → Minor with concrete fixes; refuses numeric scoring when experimental results are absent | `reviewer_lens.md`, `datasets_metrics.md` |
 

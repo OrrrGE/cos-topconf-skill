@@ -61,7 +61,7 @@ flowchart LR
 |---|---|---|
 | **(A) 领域问答** | 主流范式、技术谱系、方向拥挤度、空白清单 | `paradigms.md` + `corpus_stats.md` + `frontier.md` |
 | **(B) Idea 构思与查新** | 挖 gap →「子方向 × 模式」组合 → **机制 + 卖点双轮查新** → 按算力档位评估可行性与 MVE | `idea_playbook.md` + `paradigms.md` + `frontier.md` |
-| **(C) 实验设计与结果解读** | 数据集/split、分类基线与历史数值（核对 0–1 / 0–100 刻度与防泄漏）、消融/效率/审稿必问清单 | `datasets_metrics.md` + `reviewer_lens.md` + 卡片 §4/§8 |
+| **(C) 实验设计与结果解读** | 数据集/split、分类基线与历史数值（核对 0–1 / 0–100 刻度与防泄漏）、消融/效率/审稿必问清单；**每条建议随附论文名、原文小节/表号及原作者基线选型理由** | `datasets_metrics.md` + `reviewer_lens.md` + 卡片 §4/§8 |
 | **(D) 分章节写作与润色** | 按会议与论文类型写标题/摘要/引言/方法/实验/Limitations，附 move 标注与原文句式库；缺数用 `[TODO]` 占位零编造 | `writing_style.md` + `anti_defensive.md` + 卡片 §5/§6 |
 | **(E) 模拟审稿** | 逐章逐表按「致命 → 重要 → 次要」抓漏洞、列缺失实验与漏引；无实验结果稿件拒打分，仅给达标门槛 | `reviewer_lens.md` + `datasets_metrics.md` |
 
